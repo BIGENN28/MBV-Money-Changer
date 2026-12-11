@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT. Mitra Bassire Valuta (MBV) - Authorized Money Changer Legian Bali</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Info Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-inner">
+            <div class="top-info">
+                <span><i class="fa-solid fa-shield-halved"></i> <span data-id="Authorized Money Changer - Berizin Resmi" data-en="Authorized Money Changer - Officially Licensed">Authorized Money Changer - Berizin Resmi</span></span>
+                <span class="divider">|</span>
+                <span><i class="fa-solid fa-percent"></i> <strong>NO TAX & NO COMMISSION</strong></span>
+            </div>
+            <div class="top-location">
+                <a href="https://maps.app.goo.gl/He4HdrgeTByivNu66" target="_blank" rel="noopener noreferrer">
+                    <i class="fa-solid fa-location-dot"></i> Jl. Raya Legian, Kuta, Bali
+                </a>
+                <button id="langToggle" class="lang-btn" title="Switch Language">
+                    <i class="fa-solid fa-globe"></i> <span id="currentLang">ID / EN</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-inner">
+            <a href="#home" class="brand">
+                <div class="brand-logo">
+                    <span>MBV</span>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title">PT. MITRA BASSIRE VALUTA</span>
+                    <span class="brand-sub">AUTHORIZED MONEY CHANGER</span>
+                </div>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" data-id="Beranda" data-en="Home">Beranda</a>
+                <a href="#currencies" data-id="Mata Uang" data-en="Currencies">Mata Uang</a>
+                <a href="#about" data-id="Tentang & Galeri" data-en="About & Gallery">Tentang & Galeri</a>
+                <a href="#location" data-id="Lokasi" data-en="Location">Lokasi</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://maps.app.goo.gl/He4HdrgeTByivNu66" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">
+                    <i class="fa-solid fa-diamond-turn-right"></i> <span data-id="Petunjuk Arah" data-en="Get Directions">Petunjuk Arah</span>
+                </a>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-certificate"></i>
+                    <span data-id="AUTHORIZED MONEY CHANGER • JL. RAYA LEGIAN BALI" data-en="AUTHORIZED MONEY CHANGER • JL. RAYA LEGIAN BALI">AUTHORIZED MONEY CHANGER • JL. RAYA LEGIAN BALI</span>
+                </div>
+                <h1 class="hero-title">
+                    <span data-id="Penukaran Valuta Asing" data-en="Trusted Currency Exchange">Penukaran Valuta Asing</span>
+                    <span class="highlight-gold" data-id="Terpercaya, Aman & Terbaik" data-en="Safe, Fast & Reliable">Terpercaya, Aman & Terbaik</span>
+                    <span data-id="di Jantung Legian Bali" data-en="in the Heart of Legian Bali">di Jantung Legian Bali</span>
+                </h1>
+                <p class="hero-desc" data-id="PT. Mitra Bassire Valuta (MBV) menghadirkan layanan penukaran uang asing resmi dengan nilai tukar kompetitif, transparansi penuh, bebas pajak dan biaya komisi, serta ruang transaksi ber-AC yang aman dan nyaman." data-en="PT. Mitra Bassire Valuta (MBV) provides official foreign currency exchange services with competitive rates, full transparency, zero tax and commission fees, and a safe, comfortable air-conditioned office.">
+                    PT. Mitra Bassire Valuta (MBV) menghadirkan layanan penukaran uang asing resmi dengan nilai tukar kompetitif, transparansi penuh, bebas pajak dan biaya komisi, serta ruang transaksi ber-AC yang aman dan nyaman.
+                </p>
+
+                <div class="hero-highlights">
+                    <div class="hl-item">
+                        <i class="fa-solid fa-check-circle"></i>
+                        <span data-id="Tanpa Pajak & Komisi" data-en="No Tax & No Commission">Tanpa Pajak & Komisi</span>
+                    </div>
+                    <div class="hl-item">
+                        <i class="fa-solid fa-check-circle"></i>
+                        <span data-id="Mesin Hitung Modern" data-en="Modern Counting Machine">Mesin Hitung Modern</span>
+                    </div>
+                    <div class="hl-item">
+                        <i class="fa-solid fa-check-circle"></i>
+                        <span data-id="Lokasi Strategis Legian" data-en="Strategic Legian Spot">Lokasi Strategis Legian</span>
+                    </div>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="#currencies" class="btn btn-gold btn-lg">
+                        <i class="fa-solid fa-money-bill-wave"></i>
+                        <span data-id="Lihat Mata Uang" data-en="Supported Currencies">Lihat Mata Uang</span>
+                    </a>
+                    <a href="https://maps.app.goo.gl/He4HdrgeTByivNu66" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-lg">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <span data-id="Kunjungi Kantor Kami" data-en="Visit Our Office">Kunjungi Kantor Kami</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-card-wrapper">
+                    <img src="./images/storefront.jpg" alt="Kantor PT. Mitra Bassire Valuta Jl. Raya Legian Bali" class="hero-img">
+                    <div class="floating-badge top-right">
+                        <span class="pulse-dot"></span>
+                        <span data-id="Buka Setiap Hari" data-en="Open Daily">Buka Setiap Hari</span>
+                    </div>
+                    <div class="floating-card bottom-left">
+                        <div class="fc-icon"><i class="fa-solid fa-award"></i></div>
+                        <div>
+                            <strong>PT. Mitra Bassire Valuta</strong>
+                            <small>Authorized Money Changer • Jl. Raya Legian, Bali</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Banner -->
+    <section class="trust-strip">
+        <div class="container trust-grid">
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+                <div>
+                    <h4>No Tax & No Commission</h4>
+                    <p data-id="Nilai tukar bersih sesuai papan kurs kantor tanpa potongan tersembunyi." data-en="Net exchange value as displayed in our office with zero hidden deductions.">Nilai tukar bersih sesuai papan kurs kantor tanpa potongan tersembunyi.</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <div>
+                    <h4 data-id="100% Resmi & Aman" data-en="100% Official & Secure">100% Resmi & Aman</h4>
+                    <p data-id="Beroperasi resmi dengan standar keamanan tinggi & penghitungan transparan." data-en="Officially licensed with high security standards & transparent counting.">Beroperasi resmi dengan standar keamanan tinggi & penghitungan transparan.</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fa-solid fa-snowflake"></i></div>
+                <div>
+                    <h4 data-id="Ruang Transaksi Nyaman" data-en="Comfortable Office">Ruang Transaksi Nyaman</h4>
+                    <p data-id="Ruangan bersih, ber-AC, dilengkapi sofa tunggu dan mesin hitung uang." data-en="Clean, air-conditioned room with waiting sofas and bill counters.">Ruangan bersih, ber-AC, dilengkapi sofa tunggu dan mesin hitung uang.</p>
+                </div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon"><i class="fa-solid fa-coins"></i></div>
+                <div>
+                    <h4 data-id="Multi Mata Uang Dunia" data-en="Major Global Currencies">Multi Mata Uang Dunia</h4>
+                    <p data-id="Melayani USD, AUD, EUR, GBP, JPY, SGD, MYR, RMB, dan lainnya." data-en="Supporting USD, AUD, EUR, GBP, JPY, SGD, MYR, RMB, and more.">Melayani USD, AUD, EUR, GBP, JPY, SGD, MYR, RMB, dan lainnya.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accepted Banknotes Gallery Section -->
+    <section class="section currencies-section" id="currencies">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag" data-id="MATA UANG YANG DILAYANI" data-en="SUPPORTED BANKNOTES">MATA UANG YANG DILAYANI</span>
+                <h2 class="section-title" data-id="Menerima Berbagai Pecahan Valuta Asing" data-en="We Accept Various Foreign Banknote Denominations">Menerima Berbagai Pecahan Valuta Asing</h2>
+                <p class="section-subtitle" data-id="Kami melayani penukaran uang kertas (banknotes) dari berbagai negara utama dunia dalam kondisi baik." data-en="We accept paper banknotes from major countries around the world in good condition.">
+                    Kami melayani penukaran uang kertas (banknotes) dari berbagai negara utama dunia dalam kondisi baik.
+                </p>
+            </div>
+
+            <div class="currency-cards-grid">
+                <div class="curr-card">
+                    <div class="curr-img-wrap">
+                        <img src="./images/usd.jpg" alt="US Dollar USD Banknotes">
+                        <span class="curr-code-badge">USD</span>
+                    </div>
+                    <div class="curr-card-body">
+                        <div class="curr-title-row">
+                            <h4>US Dollar</h4>
+                            <span class="flag-tag" data-id="🇺🇸 Amerika Serikat" data-en="🇺🇸 United States">🇺🇸 Amerika Serikat</span>
+                        </div>
+                        <p data-id="Menerima pecahan $1, $5, $10, $20, $50, hingga $100 emisi terbaru." data-en="Accepting $1, $5, $10, $20, $50, and $100 notes.">Menerima pecahan $1, $5, $10, $20, $50, hingga $100 emisi terbaru.</p>
+                    </div>
+                </div>
+
+                <div class="curr-card">
+                    <div class="curr-img-wrap">
+                        <img src="./images/aud.jpg" alt="Australian Dollar AUD Banknotes">
+                        <span class="curr-code-badge">AUD</span>
+                    </div>
+                    <div class="curr-card-body">
+                        <div class="curr-title-row">
+                            <h4>Australian Dollar</h4>
+                            <span class="flag-tag">🇦🇺 Australia</span>
+                        </div>
+                        <p data-id="Menerima pecahan polimer $5, $10, $20, $50, dan $100 AUD." data-en="Accepting $5, $10, $20, $50, and $100 polymer AUD notes.">Menerima pecahan polimer $5, $10, $20, $50, dan $100 AUD.</p>
+                    </div>
+                </div>
+
+                <div class="curr-card">
+                    <div class="curr-img-wrap">
+                        <img src="./images/eur.jpg" alt="Euro EUR Banknotes">
+                        <span class="curr-code-badge">EUR</span>
+                    </div>
+                    <div class="curr-card-body">
+                        <div class="curr-title-row">
+                            <h4>Euro</h4>
+                            <span class="flag-tag" data-id="🇪🇺 Uni Eropa" data-en="🇪🇺 European Union">🇪🇺 Uni Eropa</span>
+                        </div>
+                        <p data-id="Menerima pecahan €10, €20, €50, €100, €200, hingga €500." data-en="Accepting €10, €20, €50, €100, €200, and €500 notes.">Menerima pecahan €10, €20, €50, €100, €200, hingga €500.</p>
+                    </div>
+                </div>
+
+                <div class="curr-card">
+                    <div class="curr-img-wrap">
+                        <img src="./images/gbp.jpg" alt="British Pound Sterling GBP Banknotes">
+                        <span class="curr-code-badge">GBP</span>
+                    </div>
+                    <div class="curr-card-body">
+                        <div class="curr-title-row">
+                            <h4>Pound Sterling</h4>
+                            <span class="flag-tag" data-id="🇬🇧 Inggris" data-en="🇬🇧 United Kingdom">🇬🇧 Inggris</span>
+                        </div>
+                        <p data-id="Menerima pecahan polimer Bank of England £5, £10, £20, dan £50." data-en="Accepting Bank of England polymer £5, £10, £20, and £50 notes.">Menerima pecahan polimer Bank of England £5, £10, £20, dan £50.</p>
+                    </div>
+                </div>
+
+                <div class="curr-card">
+                    <div class="curr-img-wrap">
+                        <img src="./images/rmb.jpg" alt="Chinese Yuan RMB CNY Banknotes">
+                        <span class="curr-code-badge">RMB / CNY</span>
+                    </div>
+                    <div class="curr-card-body">
+                        <div class="curr-title-row">
+                            <h4>Chinese Yuan</h4>
+                            <span class="flag-tag" data-id="🇨🇳 Tiongkok" data-en="🇨🇳 China">🇨🇳 Tiongkok</span>
+                        </div>
+                        <p data-id="Menerima pecahan ¥1, ¥5, ¥10, ¥20, ¥50, dan ¥100 Renminbi." data-en="Accepting ¥1, ¥5, ¥10, ¥20, ¥50, and ¥100 Renminbi notes.">Menerima pecahan ¥1, ¥5, ¥10, ¥20, ¥50, dan ¥100 Renminbi.</p>
+                    </div>
+                </div>
+
+                <div class="curr-card">
+                    <div class="curr-img-wrap">
+                        <img src="./images/myr.jpg" alt="Malaysian Ringgit MYR Banknotes">
+                        <span class="curr-code-badge">MYR</span>
+                    </div>
+                    <div class="curr-card-body">
+                        <div class="curr-title-row">
+                            <h4>Malaysian Ringgit</h4>
+                            <span class="flag-tag">🇲🇾 Malaysia</span>
+                        </div>
+                        <p data-id="Menerima pecahan RM1, RM5, RM10, RM20, RM50, dan RM100." data-en="Accepting RM1, RM5, RM10, RM20, RM50, and RM100 notes.">Menerima pecahan RM1, RM5, RM10, RM20, RM50, dan RM100.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="more-currencies-banner">
+                <div class="mcb-left">
+                    <i class="fa-solid fa-earth-asia"></i>
+                    <div>
+                        <h4 data-id="Tersedia Juga JPY (Yen Jepang), SGD (Dolar Singapura), NZD, CAD, CHF, THB, KRW & Lainnya" data-en="Also Available: JPY (Japanese Yen), SGD (Singapore Dollar), NZD, CAD, CHF, THB, KRW & More">
+                            Tersedia Juga JPY (Yen Jepang), SGD (Dolar Singapura), NZD, CAD, CHF, THB, KRW & Lainnya
+                        </h4>
+                        <p data-id="Other Currencies Available Inside — Silakan datang langsung ke konter kami di Jl. Raya Legian untuk mengecek ketersediaan mata uang negara lainnya." data-en="Other Currencies Available Inside — Visit our counter on Jl. Raya Legian directly to check availability for other world currencies.">
+                            Other Currencies Available Inside — Silakan datang langsung ke konter kami di Jl. Raya Legian untuk mengecek ketersediaan mata uang negara lainnya.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Office Gallery Section -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-gallery">
+                    <div class="gallery-main">
+                        <img src="./images/interior.jpg" alt="Interior Kantor PT. Mitra Bassire Valuta">
+                        <div class="gallery-caption">
+                            <i class="fa-solid fa-building-shield"></i>
+                            <span data-id="Interior Kantor PT. Mitra Bassire Valuta — Bersih, Ber-AC & Aman" data-en="PT. Mitra Bassire Valuta Interior — Clean, Air-Conditioned & Secure">Interior Kantor PT. Mitra Bassire Valuta — Bersih, Ber-AC & Aman</span>
+                        </div>
+                    </div>
+                    <div class="gallery-sub-grid">
+                        <div class="gallery-sub-card">
+                            <img src="./images/storefront.jpg" alt="Tampak Depan Kantor MBV Legian">
+                            <span data-id="Tampak Depan Jl. Raya Legian" data-en="Jl. Raya Legian Storefront">Tampak Depan Jl. Raya Legian</span>
+                        </div>
+                        <div class="feature-highlight-box">
+                            <div class="fhb-number">0%</div>
+                            <div class="fhb-title" data-id="Komisi & Pajak" data-en="Commission & Tax">Komisi & Pajak</div>
+                            <p data-id="Anda menerima jumlah penuh sesuai nilai tukar resmi yang tertera di papan kurs kantor kami." data-en="You receive the exact full amount displayed on our official office rate board.">Anda menerima jumlah penuh sesuai nilai tukar resmi yang tertera di papan kurs kantor kami.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content">
+                    <span class="section-tag" data-id="TENTANG & GALERI" data-en="ABOUT & GALLERY">TENTANG & GALERI</span>
+                    <h2 class="section-title" data-id="Mengapa Memilih PT. Mitra Bassire Valuta (MBV)?" data-en="Why Choose PT. Mitra Bassire Valuta (MBV)?">Mengapa Memilih PT. Mitra Bassire Valuta (MBV)?</h2>
+                    <p class="about-text" data-id="Berlokasi strategis di koridor wisata utama Jl. Raya Legian, Bali, PT. Mitra Bassire Valuta (MBV) hadir sebagai mitra penukaran valuta asing resmi yang mengutamakan kejujuran, keamanan, dan kenyamanan setiap wisatawan maupun masyarakat lokal." data-en="Strategically located along the main tourism corridor of Jl. Raya Legian, Bali, PT. Mitra Bassire Valuta (MBV) stands as an authorized foreign exchange partner prioritizing honesty, safety, and comfort for travelers and locals alike.">
+                        Berlokasi strategis di koridor wisata utama <strong>Jl. Raya Legian, Bali</strong>, <strong>PT. Mitra Bassire Valuta (MBV)</strong> hadir sebagai mitra penukaran valuta asing resmi yang mengutamakan kejujuran, keamanan, dan kenyamanan setiap wisatawan maupun masyarakat lokal.
+                    </p>
+                    <p class="about-text" data-id="Dengan identitas kantor berwarna merah dan emas yang mudah dikenali, kami menyediakan fasilitas ruangan tertutup ber-AC, layar monitor kurs digital di dalam ruangan, mesin penghitung uang berkecepatan tinggi, serta petugas kasir yang ramah dan profesional." data-en="Featuring our distinctive red and gold storefront, we offer a secure air-conditioned indoor counter, digital indoor rate monitor, high-speed banknote counting machines, and friendly, professional tellers.">
+                        Dengan identitas kantor berwarna merah dan emas yang mudah dikenali, kami menyediakan fasilitas ruangan tertutup ber-AC, layar monitor kurs digital di dalam ruangan, mesin penghitung uang berkecepatan tinggi, serta petugas kasir yang ramah dan profesional.
+                    </p>
+
+                    <div class="standards-list">
+                        <div class="std-item">
+                            <div class="std-icon"><i class="fa-solid fa-eye"></i></div>
+                            <div>
+                                <h4 data-id="Penghitungan Transparan di Depan Anda" data-en="Transparent Counting in Front of You">Penghitungan Transparan di Depan Anda</h4>
+                                <p data-id="Uang dihitung menggunakan mesin penghitung uang dan diverifikasi langsung bersama Anda sebelum transaksi selesai." data-en="Cash is counted with our bill counter and verified directly with you before completing the transaction.">Uang dihitung menggunakan mesin penghitung uang dan diverifikasi langsung bersama Anda sebelum transaksi selesai.</p>
+                            </div>
+                        </div>
+                        <div class="std-item">
+                            <div class="std-icon"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+                            <div>
+                                <h4 data-id="Bukti Transaksi Resmi" data-en="Official Transaction Receipt">Bukti Transaksi Resmi</h4>
+                                <p data-id="Setiap penukaran disertai struk/nota resmi PT. Mitra Bassire Valuta sebagai jaminan legalitas." data-en="Every exchange includes an official PT. Mitra Bassire Valuta receipt as a guarantee of legitimacy.">Setiap penukaran disertai struk/nota resmi PT. Mitra Bassire Valuta sebagai jaminan legalitas.</p>
+                            </div>
+                        </div>
+                        <div class="std-item">
+                            <div class="std-icon"><i class="fa-solid fa-couch"></i></div>
+                            <div>
+                                <h4 data-id="Area Tunggu Nyaman & Aman" data-en="Comfortable & Safe Waiting Area">Area Tunggu Nyaman & Aman</h4>
+                                <p data-id="Dilengkapi pintu kaca pengaman, ruang ber-AC sejuk, dan tempat duduk empuk untuk kenyamanan transaksi Anda." data-en="Equipped with glass security doors, cool air-conditioning, and plush seating for a relaxed exchange.">Dilengkapi pintu kaca pengaman, ruang ber-AC sejuk, dan tempat duduk empuk untuk kenyamanan transaksi Anda.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact Section -->
+    <section class="section location-section" id="location">
+        <div class="container">
+            <div class="location-wrapper">
+                <div class="location-info">
+                    <span class="section-tag tag-gold" data-id="LOKASI KANTOR" data-en="OFFICE LOCATION">LOKASI KANTOR</span>
+                    <h2 data-id="Kunjungi Kantor Kami di Jl. Raya Legian, Bali" data-en="Visit Our Office at Jl. Raya Legian, Bali">Kunjungi Kantor Kami di Jl. Raya Legian, Bali</h2>
+                    <p data-id="Mudah ditemukan dengan papan nama besar berwarna Merah & Kuning Emas bertuliskan PT. MITRA BASSIRE VALUTA (MBV)." data-en="Easily spotted by our prominent Red & Gold signage reading PT. MITRA BASSIRE VALUTA (MBV).">
+                        Mudah ditemukan dengan papan nama besar berwarna Merah & Kuning Emas bertuliskan <strong>PT. MITRA BASSIRE VALUTA (MBV)</strong>.
+                    </p>
+
+                    <div class="contact-cards">
+                        <div class="c-card">
+                            <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h5 data-id="Alamat Kantor" data-en="Office Address">Alamat Kantor</h5>
+                                <p>Jl. Raya Legian, Kec. Kuta, Kabupaten Badung, Bali 80361, Indonesia</p>
+                            </div>
+                        </div>
+
+                        <div class="c-card">
+                            <div class="c-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div>
+                                <h5 data-id="Jam Operasional" data-en="Operating Hours">Jam Operasional</h5>
+                                <p data-id="Buka Setiap Hari: 08.00 – 22.00 WITA" data-en="Open Daily: 08:00 AM – 10:00 PM (WITA)">Buka Setiap Hari: 08.00 – 22.00 WITA</p>
+                            </div>
+                        </div>
+
+                        <div class="c-card">
+                            <div class="c-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                            <div>
+                                <h5 data-id="Jaminan Layanan" data-en="Service Guarantee">Jaminan Layanan</h5>
+                                <p>Authorized Money Changer • No Tax & No Commission</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="location-btns">
+                        <a href="https://maps.app.goo.gl/He4HdrgeTByivNu66" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">
+                            <i class="fa-solid fa-diamond-turn-right"></i>
+                            <span data-id="Buka Lokasi di Google Maps" data-en="Open Exact Location in Google Maps">Buka Lokasi di Google Maps</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="location-map">
+                    <iframe 
+                        title="Lokasi PT. Mitra Bassire Valuta Jl. Raya Legian Bali"
+                        src="https://maps.google.com/maps?q=PT.%20Mitra%20Bassire%20Valuta%20Jl.%20Raya%20Legian%20Bali&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="brand">
+                    <div class="brand-logo"><span>MBV</span></div>
+                    <div class="brand-text">
+                        <span class="brand-title">PT. MITRA BASSIRE VALUTA</span>
+                        <span class="brand-sub">AUTHORIZED MONEY CHANGER</span>
+                    </div>
+                </div>
+                <p data-id="Layanan penukaran mata uang asing resmi, cepat, aman, dan tanpa komisi di Jl. Raya Legian, Bali." data-en="Official, fast, safe, and zero-commission foreign currency exchange service on Jl. Raya Legian, Bali.">
+                    Layanan penukaran mata uang asing resmi, cepat, aman, dan tanpa komisi di Jl. Raya Legian, Bali.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4 data-id="Navigasi" data-en="Navigation">Navigasi</h4>
+                <ul>
+                    <li><a href="#home" data-id="Beranda" data-en="Home">Beranda</a></li>
+                    <li><a href="#currencies" data-id="Mata Uang" data-en="Currencies">Mata Uang</a></li>
+                    <li><a href="#about" data-id="Tentang & Galeri" data-en="About & Gallery">Tentang & Galeri</a></li>
+                    <li><a href="#location" data-id="Lokasi" data-en="Location">Lokasi</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4 data-id="Kantor Legian" data-en="Legian Office">Kantor Legian</h4>
+                <p><i class="fa-solid fa-location-dot"></i> <a href="https://maps.app.goo.gl/He4HdrgeTByivNu66" target="_blank" rel="noopener noreferrer">Jl. Raya Legian, Kuta, Badung, Bali</a></p>
+                <p><i class="fa-solid fa-clock"></i> 08.00 – 22.00 WITA (Setiap Hari)</p>
+                <p><i class="fa-solid fa-circle-check"></i> No Tax & No Commission</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 PT. Mitra Bassire Valuta (MBV) Authorized Money Changer. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
